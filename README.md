@@ -1,23 +1,23 @@
 # CSCI-271-FALL-2026
 
-Assignment #1:
+Assignment #1: Basic C++ set ups and printing text to the screen using cout.
 hello.cpp
-___________________________________________________________________________________________________
-Assignment #2:
-variable.cpp
-___________________________________________________________________________________________________
-Assignment #3: 
+_____________________________________________________________________________________________________
+Assignment #2: Declaring variables, storing different data types and taking users input.
+variable.cpp 
+_____________________________________________________________________________________________________
+Assignment #3:  Using if, else conditions and logical operators.
 temp_check.cpp             elgibility.cpp
-___________________________________________________________________________________________________
-Assignment #4:  
+______________________________________________________________________________________________________
+Assignment #4:  Using do - while loops for input validation and for loops to repeat.
 mult_table.cpp             menu_validate.cpp
-___________________________________________________________________________________________________
-Assignment #5:
-score_stats.cpp            search_count.cpp      array_utils.cpp.
-___________________________________________________________________________________________________
-Assignment #7:
+______________________________________________________________________________________________________
+Assignment #5: Storing lists of data in arrays and passing them into function to search and process.
+score_stats.cpp            search_count.cpp     
+______________________________________________________________________________________________________
+Assignment #7: Searching sorted arrays and using std :: vector list to track and calculate.
 binary_search.cpp          grade.tracker.cpp
-___________________________________________________________________________________________________
+______________________________________________________________________________________________________
 
 *First part of the program is instruction manual # include <iostream> this code acts as libary which will pull out codes that will need to run this program.
 
