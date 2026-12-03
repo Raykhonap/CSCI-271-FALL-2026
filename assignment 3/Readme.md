@@ -1,1 +1,3 @@
+# ASSIGNMENT 3
 
+For this assignment we created two programs. The first program was checking the temperature, it asks user for the temperature in Fahrenheit, then it takes users input after it goes through if, else if, else loop depending on the condition it gives output whether weather is warm or cold. Second program checks if the user is eligible for a discount, it asks users age and whether they're a member, they answer with 1 as a yes 0 as a no. Then it goes through loop condition, it checks whether age is greater than or equal to 18 and whether they're a member. If they are it prints out they're eligible for the dsicount, or else they're not eligible for a discount.
