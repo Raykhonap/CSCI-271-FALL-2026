@@ -1,1 +1,4 @@
+# ASSIGNMENT 5
 
+In this assignment I created two programs. First program collects certain amount of scores, depending on the fixed array size, then it runs through loop sums up all entered scores together then it goes through other loop compare scores to find highest and lowest value and prints out all the entered scores, sum of all added scores as well as highest and lowest scores.
+The second program uses a fixed array of 6 numbers. It runs through a loop; first, it prints the numbers in their original order, and then it prints the reversed order. Also, it asks the user to enter a number, and then it counts how many numbers in the array are greater than the entered number. When a number in the array is greater than the entered number, the count gets added to by one, and then finally, it prints the final count.
